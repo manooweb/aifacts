@@ -53,8 +53,8 @@
   let current = 0;
   const show = (i) => {
     const [n, a, b] = facts[i];
-    document.getElementById('a').textContent = a;
-    document.getElementById('b').textContent = b;
+    document.getElementById('a').textContent = insecable(a);
+    document.getElementById('b').textContent = insecable(b);
     document.getElementById('tag').textContent = 'Fact n°' + n;
     current = i;
   };

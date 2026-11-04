@@ -108,7 +108,7 @@
   // Aperçu : le texte saisi, ou l'exemple en grisé tant que le champ est vide
   const afficher = (champ, cible) => {
     const texte = champ.value.trim();
-    cible.textContent = texte || champ.placeholder;
+    cible.textContent = insecable(texte || champ.placeholder);
     cible.classList.toggle('vide', !texte);
   };
   const preview = () => {
