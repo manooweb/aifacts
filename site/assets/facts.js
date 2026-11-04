@@ -1,0 +1,6 @@
+// Facts publiés ou programmés sur LinkedIn : [numéro, accroche, chute, date et heure de publication].
+// Un fact n'apparaît sur le site qu'à partir de sa date (heure locale du visiteur).
+const FACTS = [
+  [1, "Claude a remplacé une équipe de 10 développeurs.", "Il en a fallu 12 pour relire son code.", "2026-10-30T09:00"],
+  [2, "Claude fait une mise en prod le vendredi à 17 h.", "C'est le week-end qui est décalé.", "2026-11-06T09:00"],
+].filter((fact) => new Date(fact[3]) <= new Date());

@@ -18,6 +18,7 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
 <link rel="stylesheet" href="/assets/style.css?v=6">
 <script src="/assets/matomo.js"></script>
+<script src="/assets/facts.js"></script>
 </head>
 <body>
 <main>
@@ -47,10 +48,7 @@
 <footer>aifacts.fr — 100 % véridique* · <span>*ou presque</span> · <a href="https://github.com/manooweb/aifacts">Code source sur GitHub</a></footer>
 
 <script>
-  const facts = [
-    // Uniquement les facts déjà publiés sur LinkedIn
-    [1, "Claude a remplacé une équipe de 10 développeurs.", "Il en a fallu 12 pour relire son code."],
-  ];
+  const facts = FACTS;
   if (facts.length < 2) document.getElementById('more').hidden = true;
   let current = 0;
   const show = (i) => {
