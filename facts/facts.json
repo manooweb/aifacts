@@ -1,4 +1,5 @@
 [
   {"id": 1, "setup": "Claude a remplacé une équipe de 10 développeurs.", "punchline": "Il en a fallu 12 pour relire son code.", "status": "publie", "published": "2026-10-30", "channel": "linkedin"},
-  {"id": 2, "setup": "Claude fait une mise en prod le vendredi à 17 h.", "punchline": "C'est le week-end qui est décalé.", "status": "publie", "published": "2026-11-06", "channel": "linkedin"}
+  {"id": 2, "setup": "Claude fait une mise en prod le vendredi à 17 h.", "punchline": "C'est le week-end qui est décalé.", "status": "publie", "published": "2026-11-06", "channel": "linkedin"},
+  {"id": 3, "setup": "L'ATS dopé à l'IA trie 1 000 candidatures à la seconde.", "punchline": "Il n'en a gardé qu'une : la sienne.", "status": "publie", "published": "2026-11-13", "channel": "linkedin"}
 ]
