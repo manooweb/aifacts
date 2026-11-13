@@ -31,4 +31,4 @@ Les propositions envoyées par le formulaire arrivent dans `data/propositions.js
 ## Licences
 
 - **Code** : [MIT](LICENSE)
-- **Facts et visuels** : [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Réutilisation libre, en citant « AI! FACTS – aifacts.fr ».
+- **Facts et visuels** : [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Réutilisation libre, en citant « AI! FACTS (aifacts.fr) ».
