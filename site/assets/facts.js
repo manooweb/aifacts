@@ -5,6 +5,7 @@ const FACTS = [
   [2, "Claude fait une mise en prod le vendredi à 17 h.", "C'est le week-end qui est décalé.", "2026-11-06T09:00"],
   [3, "L'ATS dopé à l'IA trie 1\u00a0000 candidatures à la seconde.", "Il n'en a gardé qu'une\u00a0: la sienne.", "2026-11-20T09:15"],
   [4, "Claude n'a pas besoin qu'on commente «\u00a0SKILLS\u00a0».", "Il vous a déjà MP son guide.", "2026-11-20T09:30"],
+  [5, "Quand Claude fait le Black Friday,", "le Cyber Monday est annulé.", "2026-11-27T12:00"],
 ].filter((fact) => new Date(fact[3]) <= new Date());
 
 // Affichage sur une carte : trait d'union insécable, pour ne pas couper « week-end » en fin de ligne
