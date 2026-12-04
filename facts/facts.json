@@ -6,5 +6,7 @@
   {"id": 5, "setup": "Quand Claude fait le Black Friday,", "punchline": "le Cyber Monday est annulé.", "status": "publie", "published": "2026-11-27", "channel": "linkedin"},
   {"id": 6, "setup": "Quand Claude ouvre son calendrier de l'Avent,", "punchline": "Noël est avancé au 2 décembre.", "status": "publie", "published": "2026-12-04", "channel": "linkedin"},
   {"id": 7, "setup": "Quand Claude passe son entretien annuel,", "punchline": "c'est son manager qui ressort augmenté.", "status": "planifie", "published": "2026-12-11", "channel": "linkedin"},
-  {"id": 8, "setup": "Quand Claude fait la tournée du Père Noël,", "punchline": "les rennes passent en télétravail.", "status": "planifie", "published": "2026-12-18", "channel": "linkedin"}
+  {"id": 8, "setup": "Quand Claude fait la tournée du Père Noël,", "punchline": "les rennes passent en télétravail.", "status": "planifie", "published": "2026-12-18", "channel": "linkedin"},
+  {"id": 9, "setup": "Quand Claude choisit les cadeaux,", "punchline": "personne ne les revend le 26.", "status": "planifie", "published": "2026-12-25", "channel": "linkedin"},
+  {"id": 10, "setup": "Quand Claude prend ses bonnes résolutions,", "punchline": "il les a toutes tenues à minuit une.", "status": "planifie", "published": "2027-01-01", "channel": "linkedin"}
 ]

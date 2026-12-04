@@ -9,6 +9,8 @@ const FACTS = [
   [6, "Quand Claude ouvre son calendrier de l'Avent,", "Noël est avancé au 2\u00a0décembre.", "2026-12-04T09:45"],
   [7, "Quand Claude passe son entretien annuel,", "c'est son manager qui ressort augmenté.", "2026-12-11T09:30"],
   [8, "Quand Claude fait la tournée du Père Noël,", "les rennes passent en télétravail.", "2026-12-18T09:30"],
+  [9, "Quand Claude choisit les cadeaux,", "personne ne les revend le\u00a026.", "2026-12-25T09:30"],
+  [10, "Quand Claude prend ses bonnes résolutions,", "il les a toutes tenues à minuit\u00a0une.", "2027-01-01T09:30"],
 ].filter((fact) => new Date(fact[3]) <= new Date());
 
 // Affichage sur une carte : trait d'union insécable, pour ne pas couper « week-end » en fin de ligne
