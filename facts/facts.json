@@ -3,5 +3,6 @@
   {"id": 2, "setup": "Claude fait une mise en prod le vendredi à 17 h.", "punchline": "C'est le week-end qui est décalé.", "status": "publie", "published": "2026-11-06", "channel": "linkedin"},
   {"id": 3, "setup": "L'ATS dopé à l'IA trie 1 000 candidatures à la seconde.", "punchline": "Il n'en a gardé qu'une : la sienne.", "status": "publie", "published": "2026-11-13", "channel": "linkedin"},
   {"id": 4, "setup": "Claude n'a pas besoin qu'on commente « SKILLS ».", "punchline": "Il vous a déjà MP son guide.", "status": "publie", "published": "2026-11-20", "channel": "linkedin"},
-  {"id": 5, "setup": "Quand Claude fait le Black Friday,", "punchline": "le Cyber Monday est annulé.", "status": "publie", "published": "2026-11-27", "channel": "linkedin"}
+  {"id": 5, "setup": "Quand Claude fait le Black Friday,", "punchline": "le Cyber Monday est annulé.", "status": "publie", "published": "2026-11-27", "channel": "linkedin"},
+  {"id": 6, "setup": "Quand Claude ouvre son calendrier de l'Avent,", "punchline": "Noël est avancé au 2 décembre.", "status": "planifie", "published": "2026-12-04", "channel": "linkedin"}
 ]
