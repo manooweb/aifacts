@@ -12,3 +12,11 @@ RewriteRule ^ https://aifacts.fr%{REQUEST_URI} [L,R=301]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ go.php [L]
+
+# Pages, scripts et styles : le navigateur revérifie à chaque visite (réponse 304 si rien n'a changé),
+# pour que le nouveau fact du vendredi apparaisse sans vider le cache
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|js|css)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
